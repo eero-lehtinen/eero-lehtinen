@@ -14,6 +14,7 @@ Here are some ideas to get you started:
 -->
 
 ### Some of my projects:
+- [Workout Logger](https://github.com/eero-lehtinen/workout-logger) Local-first strength training logger for web and Android
 - [oklch-color-picker.nvim](https://github.com/eero-lehtinen/oklch-color-picker.nvim) A Neovim plugin for color picking and highlighting
 - [OKLCH Color Picker](https://github.com/eero-lehtinen/oklch-color-picker) The picker application for the above plugin that also works standalone
 - [Obsidian Tasks Calendar](https://github.com/eero-lehtinen/obsidian-tasks-calendar) Graphical calendar editor for Obisidian markdown tasks
